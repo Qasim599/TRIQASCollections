@@ -1,0 +1,19 @@
+{
+  "name": "triqas-backend",
+  "version": "1.1.0",
+  "description": "TRIQAS Collections - online sportswear shop (Node.js + Express, MVC structure)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "coverage": "c8 --reporter=text --reporter=text-summary node --test"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.14"
+  },
+  "devDependencies": {
+    "c8": "^10.1.2"
+  }
+}

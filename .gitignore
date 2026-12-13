@@ -1,0 +1,10 @@
+node_modules/
+data.json
+admin-login.json
+email-settings.json
+admin-password.txt
+uploads/*
+!uploads/products/
+uploads/products/*
+coverage/
+.env
